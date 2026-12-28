@@ -1,0 +1,22 @@
+
+#tittle{
+    color:blue;
+    font-size:25px;
+    text-align:center;
+    text-decoration-line:none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 400;
+}
+h2{
+    color:rgb(182, 25, 25);
+    text-align:center;
+}
+.intro{
+    color:rgb(19, 5, 100)
+}
+.button{
+    text-align:center
+}
+body{
+    background-color:rgb(221, 221, 199)
+}
