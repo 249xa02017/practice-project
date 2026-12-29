@@ -1,0 +1,12 @@
+let z=6;
+z+=4;
+console.log(z);
+let x=10;
+x-=2;
+console.log(x);
+let y=12;
+y*=2;
+console.log(y);
+let p=20;
+p/=2;
+console.log(p);
